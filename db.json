@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "ragk",
+      "name": "Tarang Gupta",
+      "username": "tarang1234",
+      "email": "tarang7301@gmail.com",
+      "phone": "9410627506",
+      "website": "tarangDev.com"
+    },
+    {
+      "id": "mlt4",
+      "name": "Vansh ",
+      "username": "vansh123",
+      "email": "vansh234@gmail.com",
+      "phone": "7823456098",
+      "website": "vanshDoct.com"
+    },
+    {
+      "id": "1crv",
+      "name": "Dusyant Pandey",
+      "username": "dushyantP",
+      "email": "dushyant123@gmail.com",
+      "phone": "8745108445",
+      "website": "dusp321.com"
+    },
+    {
+      "id": "n79p",
+      "name": "Jassveer Singh",
+      "username": "jass manak",
+      "email": "jass345@gmail.com",
+      "phone": "8745108456",
+      "website": "jassiBhai.com"
+    }
+  ]
+}

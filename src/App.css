@@ -1,0 +1,481 @@
+/* Global */
+body {
+  background-color: #17202a;
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+}
+
+html {
+  font-size: 80%;
+}
+
+/* Main Container */
+.post-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem;
+}
+
+/* Heading */
+.post-container h1 {
+  color: #ffffff;
+  margin-bottom: 2rem;
+  font-size: 2.4rem;
+}
+
+/* Table Wrapper */
+table {
+  width: 100%;
+  max-width: 1100px;
+  border-collapse: collapse;
+  background: #1f2a38;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* Table Head */
+thead {
+  background: linear-gradient(135deg, #0dcaf0, #0bbcd6);
+}
+
+thead th {
+  padding: 1.4rem;
+  text-align: left;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #000;
+}
+
+/* Table Body */
+tbody tr {
+  transition: background 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #202c3a;
+}
+
+tbody tr:hover {
+  background-color: #2e4053;
+}
+
+/* Table Data */
+tbody td {
+  padding: 1.3rem;
+  font-size: 1.25rem;
+  color: #ecf0f1;
+  border-bottom: 1px solid #2e4053;
+}
+
+/* Remove last border */
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table {
+    font-size: 1.1rem;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    display: block;
+    margin-bottom: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid #2e4053;
+  }
+
+  tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #0dcaf0;
+  }
+}
+
+/* Page Wrapper */
+.post-wrapper {
+  background: linear-gradient(135deg, #0f172a, #17202a);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 4rem;
+}
+
+/* Main Container */
+.post-container {
+  width: 100%;
+  max-width: 1200px;
+  background: #1f2a38;
+  padding: 3rem;
+  border-radius: 2rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+  color: #0dcaf0;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+/* Underline effect */
+.page-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(135deg, #0dcaf0, #17d4ff);
+  display: block;
+  margin: 1rem auto 0;
+  border-radius: 10px;
+}
+
+/* Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #17202a;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+/* Table Head */
+.user-table thead {
+  background: linear-gradient(135deg, #0dcaf0, #0bbcd6);
+}
+
+.user-table th {
+  padding: 1.5rem;
+  font-size: 1.3rem;
+  color: #000;
+  text-align: left;
+}
+
+/* Table Body */
+.user-table td {
+  padding: 1.4rem;
+  font-size: 1.25rem;
+  color: #ecf0f1;
+  border-bottom: 1px solid #2e4053;
+}
+
+.user-table tr:hover {
+  background-color: #22303f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .post-container {
+    padding: 2rem;
+  }
+
+  .page-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Action Cell */
+.action-cell {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+/* Common Button Style */
+.btn-action {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000;
+}
+
+/* Parent div */
+.page-wrapper {
+  position: relative;      /* IMPORTANT */
+  padding: 3rem;
+  background: #1f2a38;
+  border-radius: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  color: #0dcaf0;
+  font-size: 2.6rem;
+  font-weight: 800;
+}
+
+/* Add Button - Top Right Corner */
+.add-btn {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, #0dcaf0, #17d4ff);
+  color: #000;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(13, 202, 240, 0.6);
+}
+
+@media (max-width: 576px) {
+  .add-btn {
+    position: static;
+    display: inline-block;
+    margin-top: 1.5rem;
+  }
+
+  .page-wrapper {
+    text-align: center;
+  }
+}
+
+
+
+/* View Button */
+.view-btn {
+  background: linear-gradient(135deg, #0dcaf0, #17d4ff);
+  text-decoration: none;
+}
+
+.view-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(13, 202, 240, 0.6);
+}
+
+.edit-btn {
+  flex: 1;
+  text-align: center;
+  padding: 1.2rem;
+  border-radius: 3rem;
+  border: 1px solid #43a047;
+  background: transparent;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;   /* underline remove */
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+/* Hover */
+.edit-btn:hover {
+  background: linear-gradient(135deg, #43a047, #66bb6a);;
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(67, 160, 71, 0.6);
+}
+
+/* Active NavLink */
+.edit-btn.active {
+  background: linear-gradient(135deg, #43a047, #66bb6a);;
+  color: #000;
+}
+
+/* Edit Button */
+.edit-btnM {
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+  color: #fff;
+  text-decoration: none;
+}
+
+.edit-btnM:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(67, 160, 71, 0.6);
+}
+
+/* Delete Button */
+.delete-btn {
+  background: linear-gradient(135deg, #e53935, #ef5350);
+  color: #fff;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(229, 57, 53, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .action-cell {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+}
+/* Button Wrapper */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+
+/* Form Card */
+.custom-form {
+  width: 100%;
+  max-width: 580px;
+  margin: 1rem auto;
+  background: #1f2a38;
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6);
+}
+
+/* Form Title */
+.form-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: #0dcaf0;
+  font-weight: 700;
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+  color: #bfc9ca;
+}
+
+/* Inputs */
+.custom-form input {
+  padding: 1.1rem 1.3rem;
+  font-size: 1.25rem;
+  border-radius: 1.2rem;
+  border: 1px solid #2e4053;
+  background: #17202a;
+  color: #ffffff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.custom-form input::placeholder {
+  color: #7f8c8d;
+}
+
+.custom-form input:focus {
+  border-color: #0dcaf0;
+  box-shadow: 0 0 0 2px rgba(13, 202, 240, 0.25);
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 1.2rem;
+  border: none;
+  border-radius: 3rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(135deg, #0dcaf0, #17d4ff);
+  color: #000;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(13, 202, 240, 0.6);
+}
+
+/* Back Button as Link */
+.back-btn {
+  flex: 1;
+  text-align: center;
+  padding: 1.2rem;
+  border-radius: 3rem;
+  border: 1px solid #0dcaf0;
+  background: transparent;
+  color: #0dcaf0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;   /* underline remove */
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+/* Hover */
+.back-btn:hover {
+  background: #0dcaf0;
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(13, 202, 240, 0.5);
+}
+
+/* Active NavLink */
+.back-btn.active {
+  background: #0dcaf0;
+  color: #000;
+}
+/* Submit Button (already exists, kept for reference) */
+.submit-btn {
+  flex: 1;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+
+/* Detail Row */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid #2e4053;
+}
+
+.detail-row span {
+  color: #0dcaf0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.detail-row p {
+  color: #ecf0f1;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+/* Last border remove */
+.detail-row:last-child {
+  border-bottom: none;
+}
